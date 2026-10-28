@@ -6,7 +6,7 @@ A detail-oriented analyst with hands on experience in requirements elicitation, 
 
 ## Core Competencies
 
-Business Analysis | Project Coordination | Product Ownership | Stakeholder Management | Scrum & Kanban | Agile | User Acceptance Testing | Change Delivery | Process Improvement | Prompt Engineering | Data Analytics
+Business Analysis | Project Coordination | Product Ownership | Stakeholder Management | Scrum & Kanban | Agile | User Acceptance Testing | Change Delivery | Process Improvement | Prompt Engineering | Data Analytics | DAX
 
 ## What I Bring
 
