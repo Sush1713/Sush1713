@@ -6,7 +6,7 @@ A detail-oriented analyst with hands on experience in requirements elicitation, 
 
 ## Core Competencies
 
-Business Analysis | Project Coordination | Product Ownership | Stakeholder Management | Scrum & Kanban | Agile | User Acceptance Testing | Change Delivery | Process Improvement | Prompt Engineering | Data Analytics | DAX
+Business Analysis | Project Coordination | Product Ownership | Stakeholder Management | Scrum & Kanban | Agile | User Acceptance Testing | Change Delivery | Process Improvement | Prompt Engineering | Data Analytics | Demand Forecasting | Excel Modelling | DAX
 
 ## What I Bring
 
@@ -26,4 +26,4 @@ Business Analysis | Project Coordination | Product Ownership | Stakeholder Manag
 
 ## Tools
 
-Microsoft Office | Excel (Power Query) | MS Visio | SharePoint | Azure DevOps | Miro | Jira | Confluence | Power BI | DAX | Tableau | SQL
+Excel (Power Query, FORECAST.ETS) | Power BI | DAX | SQL | Tableau | Microsoft Office | MS Visio | SharePoint | Azure DevOps | Jira | Confluence | Miro
