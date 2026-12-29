@@ -4,9 +4,15 @@
 
 A detail-oriented analyst with hands on experience in requirements elicitation, stakeholder engagement, business process mapping, project coordination, and go-to-market activities. I specialize in simplifying complex problems into structured requirements, mapping business processes, coordinating user acceptance testing, and managing go-to-market activities to deliver scalable solutions and achieve best possible customer satisfaction.
 
+
 ## Core Competencies
 
-Business Analysis | Project Coordination | Product Ownership | Stakeholder Management | Scrum & Kanban | Agile | User Acceptance Testing | Change Delivery | Process Improvement | Prompt Engineering | Data Analytics | Demand Forecasting | Excel Modelling | DAX
+| Area | Skills |
+|---|---|
+| **Business Analysis** | Requirements Gathering • Process Mapping • Process Improvement • Stakeholder Management |
+| **Data & Insights** | Data Analysis • Demand Forecasting • Reporting & Dashboards • Pricing Analysis |
+| **Delivery & Change** | Agile • Scrum & Kanban • Change Delivery |
+| **Tools & AI** | Excel Modelling • SQL • Power BI (DAX) • Prompt Engineering |
 
 ## What I Bring
 
