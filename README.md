@@ -2,7 +2,11 @@
 
 ## Profile Summary
 
-A detail-oriented analyst with hands on experience in requirements elicitation, stakeholder engagement, business process mapping, project coordination, and go-to-market activities. I specialize in simplifying complex problems into structured requirements, mapping business processes, coordinating user acceptance testing, and managing go-to-market activities to deliver scalable solutions and achieve best possible customer satisfaction.
+Business and data analyst with a **Master of Digital Business (AI and Business Analytics), First Class Honours**, from the University of Waikato, and an MBA in Finance.
+
+I turn complex problems into clear requirements, process maps and data insights that help businesses make better decisions. My project work covers requirements gathering, process mapping, pricing analysis, demand forecasting and dashboards, using Excel, SQL and Power BI.
+
+I am interested in how AI and data can improve everyday business decisions.
 
 
 ## Core Competencies
