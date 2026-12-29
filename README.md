@@ -20,20 +20,27 @@ I am interested in how AI and data can improve everyday business decisions.
 
 ## What I Bring
 
-### Analysis and Coordination
+### Business and Data Analysis
 
-- Translating business requirements into epics, features, user stories, and acceptance criteria
-- Facilitating sprint planning, backlog refinement, three amigos sessions, retrospectives, and stand-ups for work intake, sizing, prioritisation, and scheduling
-- Coordinating user acceptance testing (UAT) to log bugs and enhancements and build the backlog for continuous improvement
-- Mapping customer journeys and business processes to run gap analysis, find improvement opportunities, and enhance user experience
-- Creating user guides, standard operating procedures (SOPs), and project documentation, and delivering training for go-to-market and change management
+- Translating business requirements into epics, features, user stories and acceptance criteria
+- Mapping customer journeys and business processes to find gaps and improvement opportunities
+- Analysing data in Excel, SQL and Power BI to find trends and support business decisions
+- Building dashboards and reports that present insights clearly
+- Creating user guides, standard operating procedures (SOPs) and project documentation
 
-### Governance and Finance
+### Governance and Data Quality
 
-- Transforming data and building dashboards for trend analysis and insights that support decision-making
-- Supporting budget control activities to ensure financial compliance
-- Managing the RAID register (Risks, Assumptions, Issues, Dependencies) to support smooth delivery
+- Checking data for errors, duplicates and missing values before analysis
+- Documenting data sources, assumptions and limitations so results can be trusted
+- Keeping accurate records and handling confidential information with care
+- Identifying risks and issues early and recording them clearly
+- Using AI tools responsibly by checking outputs and protecting private data
 
 ## Tools
 
-Excel (Power Query, FORECAST.ETS) | Power BI | DAX | SQL | Tableau | Microsoft Office | MS Visio | SharePoint | Azure DevOps | Jira | Confluence | Miro
+| Category | Tools |
+|---|---|
+| **Data Analysis & Reporting** | Excel (Power Query, FORECAST.ETS) • SQL • Power BI (DAX) • Tableau |
+| **Process Mapping & Collaboration** | Microsoft Visio • Miro |
+| **Agile & Documentation** | Jira • Confluence • Azure DevOps • SharePoint |
+| **Productivity** | Microsoft 365 (Word, PowerPoint, Outlook, Teams) |
